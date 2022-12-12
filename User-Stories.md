@@ -1,6 +1,6 @@
 ### User Stories
-As a User
-So that I can keep control of my finances
+As a User \
+So that I can keep control of my finances \
 I want to have a bank account
 
 As a User
