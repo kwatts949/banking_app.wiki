@@ -8,9 +8,9 @@
 
 Class: Account
 
-Possible methods:
-account.deposit
-account.withdraw
+Possible methods: \
+account.deposit \
+account.withdraw \
 account.print_statement
 
 #### I want to print my bank account balance.
@@ -19,8 +19,8 @@ account.print_statement
 
 Class: Statement
 
-Possible methods:
-statement.display
+Possible methods: \
+statement.display \
 statement.print_header
 
 #### I want to make a withdrawal from my bank account.
@@ -30,8 +30,8 @@ statement.print_header
 
 Class: Transaction
 
-Possible methods:
-transaction.amount
+Possible methods: \
+transaction.amount \
 transaction.date
 
 #### I want to make a deposit into my bank account.
