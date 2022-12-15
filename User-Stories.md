@@ -11,6 +11,6 @@ As a User \
 So that I can spend money \
 I want to make a withdrawal from my bank account
 
-As a User \ 
+As a User \
 So that I can save money \
 I want to make a deposit into my bank account
