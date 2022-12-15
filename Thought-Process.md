@@ -14,7 +14,7 @@ account.withdraw \
 account.print_statement
 
 #### I want to print my bank account balance.
-* This will be a sub-class, responsible for formatting the transactions into a statement.
+* This class will be responsible for formatting the transactions into a statement.
 * Acquires transactions from Account class.
 
 Class: Statement
@@ -25,7 +25,7 @@ statement.print_header
 
 #### I want to make a withdrawal from my bank account.
 * Users can create a withdrawal transaction object.
-* This will be a sub-class with few methods, responsible for storing the transaction details.
+* This will be a class with few methods, responsible for storing the transaction details.
 * Will take date and amount as arguments to satisfy spec requirements. 
 
 Class: Transaction
